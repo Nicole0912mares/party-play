@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Regalo Especial 💗</title>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+  <style>
+    body { margin: 0; background: #ffcce6; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; font-family: 'Arial', sans-serif; }
+    #ui-inicio, #carta-final { position: absolute; z-index: 10; text-align: center; background: rgba(255, 255, 255, 0.95); padding: 40px; border-radius: 30px; box-shadow: 0 10px 40px rgba(255, 105, 180, 0.4); max-width: 400px; border: 3px solid #ff69b4; }
+    #carta-final { display: none; overflow: auto; max-height: 90vh; }
+    button { padding: 15px 40px; font-size: 22px; cursor: pointer; background: #ff69b4; color: white; border: none; border-radius: 50px; transition: 0.3s; font-weight: bold; }
+    button:hover { transform: scale(1.1); background: #ff1493; }
+    h1, h2 { color: #ff1493; margin-top: 0; }
+    p { font-size: 18px; line-height: 1.5; color: #333; }
+  </style>
+</head>
+<body>
+
+<div id="ui-inicio">
+  <h1>Jugar</h1>
+  <p>Cruza el nivel para encontrar tu sorpresa...</p>
+  <button id="btnPlay">¡Empezar!</button>
+</div>
+
+<div id="carta-final">
+  <h2>¡Lo lograste! 🏰</h2>
+  <p>Hola amor,
+
+Yo sé que a veces las cosas son complicadas. Sé que hay momentos donde ni yo misma logro entenderme, donde me cuesta poner en palabras lo que siento, aunque me sea fácil comprender a los demás. Hay días en los que me pierdo dentro de mí.
+Y aun así, tú estás. Aunque no siempre entiendas todo, aunque a veces el amor también sea confuso, tú te quedas. Y eso, aunque no siempre te lo diga, significa más de lo que imaginas.
+
+Nunca he tenido una idea fija del amor, porque para mí el amor cambia según la persona. Pero contigo he descubierto que el amor puede ser sinceridad, cuidado, calma y verdad. Que puede nacer limpio, sin intenciones ocultas, sin máscaras. Me gusta pensar que lo nuestro es así: algo que crece desde la inocencia, desde las ganas genuinas de conocernos, de aprendernos cada día un poco más.
+
+También he aprendido muchas cosas contigo. A soltar lo que pesa, a no quedarme en lo que no vale la pena, a no gastar mi energía en batallas inútiles. A mirar más el presente, a respirar, a elegir la paz. Y aunque tal vez no lo notes, has sido parte de ese cambio en mí.
+
+Hay algo de ti que me encanta profundamente: tu manera de sentir el mundo. Cómo ves belleza en lo pequeño, en lo cotidiano, en lo que muchos pasarían por alto. Cómo la música te atraviesa y se vuelve parte de ti. Me gusta poder compartir ese espacio contigo, ese lenguaje que a veces no necesita palabras.
+
+Y es que tú no haces las cosas con prisa ni con dureza. Tú las haces con delicadeza. No solo cuando tocas música, sino en todo: en cómo hablas, en cómo miras, en cómo cuidas. Hasta en los gestos más simples hay suavidad. Cuando me miras con cariño, cuando me haces sentir tranquila, cuando me haces sentir segura… ahí también hay amor.
+
+Estoy orgullosa de ti. De tu historia, de tu fuerza, de lo que eres. Sé que ambos cargamos cosas difíciles, pasados que pesan, heridas que no siempre se ven. Pero aun así, aquí estamos, intentando hacerlo bien, eligiendo crecer, eligiendo no rendirnos con nosotros mismos ni con lo que sentimos.
+
+Y eso… eso vale mucho.
+
+Con cariño,
+Nicole 💌</p>
+  <button onclick="location.reload()">Volver a jugar</button>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
